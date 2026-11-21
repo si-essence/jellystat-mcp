@@ -1,0 +1,636 @@
+{
+  "project": "CyferShepard/Jellystat",
+  "version": "1.1.12",
+  "license": "MIT",
+  "commit": "e0a38eeeff4c4bbaba60abad5f76e8a54415d1a8",
+  "root": "backend",
+  "sourceSha256": "f7d030d7c1ff21d651a6fd6934738f78df5683fefeebcd7863fba90ba62a7d9b",
+  "routeTreeSha256": "e6d6f144087ac4544d9d4caf48a8f9f90d0b116112c35c2dbad5ccc888ec93fc",
+  "extractor": "Hand-written route facts from CyferShepard/Jellystat 1.1.12 backend/server.js and backend/routes (method, path, mount prefix). Purposes are original. backend/swagger.json is not copied into this package. scripts/gen-operations.mjs maps or excludes every inventory route. The second router.get('/getLibraries') in api.js is the same path and is not a second operation.",
+  "files": [
+    {
+      "path": "backend/server.js",
+      "sha256": "0648032d168808e8fb7c2b35d1f393866f06b57fd82357fc1e9632c2d4da7239"
+    },
+    {
+      "path": "backend/routes/api.js",
+      "sha256": "cd5792a75020f055447efb9c364825205069880f9a14484369e7601cd131f51a"
+    },
+    {
+      "path": "backend/routes/auth.js",
+      "sha256": "f367872a72dac57d6fd2311ef92b4dd923b7e6897336ed2c249f335f90ff2468"
+    },
+    {
+      "path": "backend/routes/backup.js",
+      "sha256": "acc0a9a6139d2ced69ffce8ae69620461c637f127c3d653d4acb730835733002"
+    },
+    {
+      "path": "backend/routes/logging.js",
+      "sha256": "3db4044a10581f2db403eba01aab179e1358f7268839a68746bb160278f27df5"
+    },
+    {
+      "path": "backend/routes/proxy.js",
+      "sha256": "75a223adfe443e77ba92c20e3eed6a92711dc3237d3836a54f4ae297b04f5880"
+    },
+    {
+      "path": "backend/routes/stats.js",
+      "sha256": "5b2a63d93cd8ae95d7cb571943ddca6df7215e3063effc866992c6eb2cfa0fc2"
+    },
+    {
+      "path": "backend/routes/sync.js",
+      "sha256": "e8a6c5b28b6d8ba22341abe1f3c7a246199f9c58085058f51475fc573e73afbd"
+    },
+    {
+      "path": "backend/routes/utils.js",
+      "sha256": "53433b4faca7a954f87aa2cb50d719bae9b7b806cfe4e70f695bf83b43db0c29"
+    },
+    {
+      "path": "backend/routes/webhooks.js",
+      "sha256": "08c2ce3942750d45eabadb8a5a20b748cb5fc06fa419479c322e98228b062508"
+    }
+  ],
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/api/getconfig",
+      "operationId": "getConfig",
+      "sourceFile": "backend/routes/api.js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/getLibraries",
+      "operationId": "getLibraries",
+      "sourceFile": "backend/routes/api.js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/getRecentlyAdded",
+      "operationId": "getRecentlyAdded",
+      "sourceFile": "backend/routes/api.js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/setconfig",
+      "operationId": "setConfig",
+      "sourceFile": "backend/routes/api.js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/setExternalUrl",
+      "operationId": "setExternalUrl",
+      "sourceFile": "backend/routes/api.js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/setPreferredAdmin",
+      "operationId": "setPreferredAdmin",
+      "sourceFile": "backend/routes/api.js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/setRequireLogin",
+      "operationId": "setRequireLogin",
+      "sourceFile": "backend/routes/api.js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/updateCredentials",
+      "operationId": "updateCredentials",
+      "sourceFile": "backend/routes/api.js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/updatePassword",
+      "operationId": "updatePassword",
+      "sourceFile": "backend/routes/api.js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/TrackedLibraries",
+      "operationId": "getTrackedLibraries",
+      "sourceFile": "backend/routes/api.js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/setExcludedLibraries",
+      "operationId": "setExcludedLibraries",
+      "sourceFile": "backend/routes/api.js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/UntrackedUsers",
+      "operationId": "getUntrackedUsers",
+      "sourceFile": "backend/routes/api.js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/setUntrackedUsers",
+      "operationId": "setUntrackedUsers",
+      "sourceFile": "backend/routes/api.js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/keys",
+      "operationId": "listKeys",
+      "sourceFile": "backend/routes/api.js"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/keys",
+      "operationId": "deleteKey",
+      "sourceFile": "backend/routes/api.js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/keys",
+      "operationId": "createKey",
+      "sourceFile": "backend/routes/api.js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/getTaskSettings",
+      "operationId": "getTaskSettings",
+      "sourceFile": "backend/routes/api.js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/setTaskSettings",
+      "operationId": "setTaskSettings",
+      "sourceFile": "backend/routes/api.js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/getActivityMonitorSettings",
+      "operationId": "getActivityMonitorSettings",
+      "sourceFile": "backend/routes/api.js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/setActivityMonitorSettings",
+      "operationId": "setActivityMonitorSettings",
+      "sourceFile": "backend/routes/api.js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/CheckForUpdates",
+      "operationId": "checkForUpdates",
+      "sourceFile": "backend/routes/api.js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/getUserDetails",
+      "operationId": "getUserDetails",
+      "sourceFile": "backend/routes/api.js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/getLibrary",
+      "operationId": "getLibrary",
+      "sourceFile": "backend/routes/api.js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/getLibraryItems",
+      "operationId": "getLibraryItems",
+      "sourceFile": "backend/routes/api.js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/getSeasons",
+      "operationId": "getSeasons",
+      "sourceFile": "backend/routes/api.js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/getEpisodes",
+      "operationId": "getEpisodes",
+      "sourceFile": "backend/routes/api.js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/getItemDetails",
+      "operationId": "getItemDetails",
+      "sourceFile": "backend/routes/api.js"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/item/purge",
+      "operationId": "purgeItem",
+      "sourceFile": "backend/routes/api.js"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/library/purge",
+      "operationId": "purgeLibrary",
+      "sourceFile": "backend/routes/api.js"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/libraryItems/purge",
+      "operationId": "purgeLibraryItems",
+      "sourceFile": "backend/routes/api.js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/getBackupTables",
+      "operationId": "getBackupTables",
+      "sourceFile": "backend/routes/api.js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/setExcludedBackupTable",
+      "operationId": "setExcludedBackupTable",
+      "sourceFile": "backend/routes/api.js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/getHistory",
+      "operationId": "getHistory",
+      "sourceFile": "backend/routes/api.js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/getLibraryHistory",
+      "operationId": "getLibraryHistory",
+      "sourceFile": "backend/routes/api.js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/getItemHistory",
+      "operationId": "getItemHistory",
+      "sourceFile": "backend/routes/api.js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/getUserHistory",
+      "operationId": "getUserHistory",
+      "sourceFile": "backend/routes/api.js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/deletePlaybackActivity",
+      "operationId": "deletePlaybackActivity",
+      "sourceFile": "backend/routes/api.js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/getActivityTimeLine",
+      "operationId": "getActivityTimeLine",
+      "sourceFile": "backend/routes/api.js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/stopTask",
+      "operationId": "stopTask",
+      "sourceFile": "backend/routes/api.js"
+    },
+    {
+      "method": "GET",
+      "path": "/stats/getLibraryOverview",
+      "operationId": "getLibraryOverview",
+      "sourceFile": "backend/routes/stats.js"
+    },
+    {
+      "method": "POST",
+      "path": "/stats/getMostViewedByType",
+      "operationId": "getMostViewedByType",
+      "sourceFile": "backend/routes/stats.js"
+    },
+    {
+      "method": "POST",
+      "path": "/stats/getMostPopularByType",
+      "operationId": "getMostPopularByType",
+      "sourceFile": "backend/routes/stats.js"
+    },
+    {
+      "method": "POST",
+      "path": "/stats/getMostViewedLibraries",
+      "operationId": "getMostViewedLibraries",
+      "sourceFile": "backend/routes/stats.js"
+    },
+    {
+      "method": "POST",
+      "path": "/stats/getMostUsedClient",
+      "operationId": "getMostUsedClient",
+      "sourceFile": "backend/routes/stats.js"
+    },
+    {
+      "method": "POST",
+      "path": "/stats/getMostActiveUsers",
+      "operationId": "getMostActiveUsers",
+      "sourceFile": "backend/routes/stats.js"
+    },
+    {
+      "method": "GET",
+      "path": "/stats/getPlaybackActivity",
+      "operationId": "getPlaybackActivity",
+      "sourceFile": "backend/routes/stats.js"
+    },
+    {
+      "method": "GET",
+      "path": "/stats/getAllUserActivity",
+      "operationId": "getAllUserActivity",
+      "sourceFile": "backend/routes/stats.js"
+    },
+    {
+      "method": "POST",
+      "path": "/stats/getUserLastPlayed",
+      "operationId": "getUserLastPlayed",
+      "sourceFile": "backend/routes/stats.js"
+    },
+    {
+      "method": "POST",
+      "path": "/stats/getGlobalUserStats",
+      "operationId": "getGlobalUserStats",
+      "sourceFile": "backend/routes/stats.js"
+    },
+    {
+      "method": "POST",
+      "path": "/stats/getGlobalItemStats",
+      "operationId": "getGlobalItemStats",
+      "sourceFile": "backend/routes/stats.js"
+    },
+    {
+      "method": "POST",
+      "path": "/stats/getGlobalLibraryStats",
+      "operationId": "getGlobalLibraryStats",
+      "sourceFile": "backend/routes/stats.js"
+    },
+    {
+      "method": "GET",
+      "path": "/stats/getLibraryCardStats",
+      "operationId": "getLibraryCardStats",
+      "sourceFile": "backend/routes/stats.js"
+    },
+    {
+      "method": "POST",
+      "path": "/stats/getLibraryCardStats",
+      "operationId": "getLibraryCardStatsOne",
+      "sourceFile": "backend/routes/stats.js"
+    },
+    {
+      "method": "GET",
+      "path": "/stats/getLibraryMetadata",
+      "operationId": "getLibraryMetadata",
+      "sourceFile": "backend/routes/stats.js"
+    },
+    {
+      "method": "POST",
+      "path": "/stats/getLibraryItemsWithStats",
+      "operationId": "getLibraryItemsWithStats",
+      "sourceFile": "backend/routes/stats.js"
+    },
+    {
+      "method": "POST",
+      "path": "/stats/getLibraryItemsPlayMethodStats",
+      "operationId": "getLibraryItemsPlayMethodStats",
+      "sourceFile": "backend/routes/stats.js"
+    },
+    {
+      "method": "POST",
+      "path": "/stats/getPlaybackMethodStats",
+      "operationId": "getPlaybackMethodStats",
+      "sourceFile": "backend/routes/stats.js"
+    },
+    {
+      "method": "POST",
+      "path": "/stats/getLibraryLastPlayed",
+      "operationId": "getLibraryLastPlayed",
+      "sourceFile": "backend/routes/stats.js"
+    },
+    {
+      "method": "GET",
+      "path": "/stats/getViewsOverTime",
+      "operationId": "getViewsOverTime",
+      "sourceFile": "backend/routes/stats.js"
+    },
+    {
+      "method": "GET",
+      "path": "/stats/getViewsByDays",
+      "operationId": "getViewsByDays",
+      "sourceFile": "backend/routes/stats.js"
+    },
+    {
+      "method": "GET",
+      "path": "/stats/getViewsByHour",
+      "operationId": "getViewsByHour",
+      "sourceFile": "backend/routes/stats.js"
+    },
+    {
+      "method": "GET",
+      "path": "/stats/getViewsByLibraryType",
+      "operationId": "getViewsByLibraryType",
+      "sourceFile": "backend/routes/stats.js"
+    },
+    {
+      "method": "GET",
+      "path": "/stats/getGenreUserStats",
+      "operationId": "getGenreUserStats",
+      "sourceFile": "backend/routes/stats.js"
+    },
+    {
+      "method": "GET",
+      "path": "/stats/getGenreLibraryStats",
+      "operationId": "getGenreLibraryStats",
+      "sourceFile": "backend/routes/stats.js"
+    },
+    {
+      "method": "GET",
+      "path": "/sync/beginSync",
+      "operationId": "beginSync",
+      "sourceFile": "backend/routes/sync.js"
+    },
+    {
+      "method": "GET",
+      "path": "/sync/beginPartialSync",
+      "operationId": "beginPartialSync",
+      "sourceFile": "backend/routes/sync.js"
+    },
+    {
+      "method": "POST",
+      "path": "/sync/fetchItem",
+      "operationId": "fetchItem",
+      "sourceFile": "backend/routes/sync.js"
+    },
+    {
+      "method": "GET",
+      "path": "/sync/syncPlaybackPluginData",
+      "operationId": "syncPlaybackPluginData",
+      "sourceFile": "backend/routes/sync.js"
+    },
+    {
+      "method": "GET",
+      "path": "/backup/beginBackup",
+      "operationId": "beginBackup",
+      "sourceFile": "backend/routes/backup.js"
+    },
+    {
+      "method": "GET",
+      "path": "/backup/restore/{filename}",
+      "operationId": "restoreBackup",
+      "sourceFile": "backend/routes/backup.js"
+    },
+    {
+      "method": "GET",
+      "path": "/backup/files",
+      "operationId": "listBackupFiles",
+      "sourceFile": "backend/routes/backup.js"
+    },
+    {
+      "method": "GET",
+      "path": "/backup/files/{filename}",
+      "operationId": "downloadBackupFile",
+      "sourceFile": "backend/routes/backup.js"
+    },
+    {
+      "method": "DELETE",
+      "path": "/backup/files/{filename}",
+      "operationId": "deleteBackupFile",
+      "sourceFile": "backend/routes/backup.js"
+    },
+    {
+      "method": "POST",
+      "path": "/backup/upload",
+      "operationId": "uploadBackup",
+      "sourceFile": "backend/routes/backup.js"
+    },
+    {
+      "method": "GET",
+      "path": "/proxy/web/assets/img/devices/",
+      "operationId": "proxyDeviceImage",
+      "sourceFile": "backend/routes/proxy.js"
+    },
+    {
+      "method": "GET",
+      "path": "/proxy/Items/Images/Backdrop/",
+      "operationId": "proxyBackdrop",
+      "sourceFile": "backend/routes/proxy.js"
+    },
+    {
+      "method": "GET",
+      "path": "/proxy/Items/Images/Primary/",
+      "operationId": "proxyPrimaryImage",
+      "sourceFile": "backend/routes/proxy.js"
+    },
+    {
+      "method": "GET",
+      "path": "/proxy/Users/Images/Primary/",
+      "operationId": "proxyUserImage",
+      "sourceFile": "backend/routes/proxy.js"
+    },
+    {
+      "method": "GET",
+      "path": "/proxy/getSessions",
+      "operationId": "getSessions",
+      "sourceFile": "backend/routes/proxy.js"
+    },
+    {
+      "method": "GET",
+      "path": "/proxy/getAdminUsers",
+      "operationId": "getAdminUsers",
+      "sourceFile": "backend/routes/proxy.js"
+    },
+    {
+      "method": "GET",
+      "path": "/proxy/getRecentlyAdded",
+      "operationId": "proxyRecentlyAdded",
+      "sourceFile": "backend/routes/proxy.js"
+    },
+    {
+      "method": "POST",
+      "path": "/proxy/validateSettings",
+      "operationId": "validateSettings",
+      "sourceFile": "backend/routes/proxy.js"
+    },
+    {
+      "method": "POST",
+      "path": "/auth/login",
+      "operationId": "login",
+      "sourceFile": "backend/routes/auth.js"
+    },
+    {
+      "method": "GET",
+      "path": "/auth/isConfigured",
+      "operationId": "isConfigured",
+      "sourceFile": "backend/routes/auth.js"
+    },
+    {
+      "method": "POST",
+      "path": "/auth/createuser",
+      "operationId": "createUser",
+      "sourceFile": "backend/routes/auth.js"
+    },
+    {
+      "method": "POST",
+      "path": "/auth/configSetup",
+      "operationId": "configSetup",
+      "sourceFile": "backend/routes/auth.js"
+    },
+    {
+      "method": "POST",
+      "path": "/utils/geolocateIp",
+      "operationId": "geolocateIp",
+      "sourceFile": "backend/routes/utils.js"
+    },
+    {
+      "method": "GET",
+      "path": "/logs/getLogs",
+      "operationId": "getLogs",
+      "sourceFile": "backend/routes/logging.js"
+    },
+    {
+      "method": "GET",
+      "path": "/webhooks",
+      "operationId": "listWebhooks",
+      "sourceFile": "backend/routes/webhooks.js"
+    },
+    {
+      "method": "GET",
+      "path": "/webhooks/{id}",
+      "operationId": "getWebhook",
+      "sourceFile": "backend/routes/webhooks.js"
+    },
+    {
+      "method": "POST",
+      "path": "/webhooks",
+      "operationId": "createWebhook",
+      "sourceFile": "backend/routes/webhooks.js"
+    },
+    {
+      "method": "PUT",
+      "path": "/webhooks/{id}",
+      "operationId": "updateWebhook",
+      "sourceFile": "backend/routes/webhooks.js"
+    },
+    {
+      "method": "DELETE",
+      "path": "/webhooks/{id}",
+      "operationId": "deleteWebhook",
+      "sourceFile": "backend/routes/webhooks.js"
+    },
+    {
+      "method": "POST",
+      "path": "/webhooks/{id}/test",
+      "operationId": "testWebhook",
+      "sourceFile": "backend/routes/webhooks.js"
+    },
+    {
+      "method": "POST",
+      "path": "/webhooks/{id}/trigger-monthly",
+      "operationId": "triggerMonthlyWebhook",
+      "sourceFile": "backend/routes/webhooks.js"
+    },
+    {
+      "method": "GET",
+      "path": "/webhooks/event-status",
+      "operationId": "webhookEventStatus",
+      "sourceFile": "backend/routes/webhooks.js"
+    },
+    {
+      "method": "POST",
+      "path": "/webhooks/toggle-event/{eventType}",
+      "operationId": "toggleWebhookEvent",
+      "sourceFile": "backend/routes/webhooks.js"
+    }
+  ]
+}
